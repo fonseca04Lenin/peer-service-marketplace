@@ -1,6 +1,9 @@
 # Peer Service Marketplace
 Team Umizoomi — Brady Stillman, Elvin Fonseca, Hiromi Nurse, Jalen Hobbs, Kyle Snell, Mike Roddy
 
+Think of a small version of TaskRabbit or Thumbtack. People list things they can do, like tutoring, fixing things around the house, or tech help. Other people find them, book a time, pay through the site, and leave a review. The payment is held until the job is done, and refunded if it's cancelled. This was a six-person team project for my senior software engineering capstone course. I owned the Git repository and wrote about 70% of the commits.
+
+
 A web platform where people can offer and find local gig-based services. Think tutoring, handyman work, tech help, etc. Users can list services, book appointments, pay through the platform, and leave reviews.
 
 ---
